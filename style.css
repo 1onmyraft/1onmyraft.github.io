@@ -238,7 +238,9 @@ figcaption { font: 13px "JetBrains Mono", monospace; color: var(--muted); margin
 .photo img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
 .deck { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; margin-top: 8px; }
 .deck p { margin-top: 0; margin-bottom: 10px; }
-.news-photo { display: block; width: 220px; height: auto; border-radius: 10px; border: 1px solid var(--line); margin: 4px 0 10px; }
+.news-photo { display: block; width: 220px; max-width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); margin: 4px 0 10px; }
+
+.news-photo.wide { width: 380px; }
 
 .split { display: grid; grid-template-columns: 1fr 300px; gap: 32px; align-items: start; }
 .split figure { margin-top: 4px; }
