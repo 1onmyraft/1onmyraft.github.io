@@ -228,6 +228,12 @@ figcaption { font: 13px "JetBrains Mono", monospace; color: var(--muted); margin
 .dg-box .dg-sub { font: 400 12px "JetBrains Mono", monospace; fill: var(--muted); }
 .dg-arrow path { fill: none; stroke: var(--red); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
+.findings { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 20px; background: var(--line); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.findings li { background: var(--bg); padding: 16px; }
+.findings strong { display: block; font: 700 24px "Space Grotesk", sans-serif; color: var(--red); }
+.findings span { font-size: 13px; color: var(--muted); line-height: 1.45; display: block; }
+.abstract .cta { margin-top: 20px; }
+
 /* News timeline */
 .timeline { list-style: none; border-left: 2px solid var(--line); margin-left: 6px; }
 .timeline li { position: relative; display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 0 0 32px 24px; }
@@ -264,6 +270,7 @@ figcaption { font: 13px "JetBrains Mono", monospace; color: var(--muted); margin
 }
 @media (max-width: 560px) {
   .tiles { grid-template-columns: 1fr; }
+  .findings { grid-template-columns: 1fr; }
   .abstract { padding: 20px; }
   .timeline li { grid-template-columns: 1fr; gap: 2px; }
 }
