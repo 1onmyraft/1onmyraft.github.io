@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home · Tyler Fleming</title>
-<meta name="description" content="Tyler Fleming, CS student at CSU Monterey Bay working on web app penetration testing, reverse engineering and software.">
+<title>Tyler Fleming · Security & Software</title>
+<meta name="description" content="Tyler Fleming, CS student and UROC Koret Scholar at CSU Monterey Bay, working on web app penetration testing, reverse engineering and software.">
 <meta property="og:title" content="Tyler Fleming · Security & Software">
-<meta property="og:description" content="Pen testing, reverse engineering and things I've built.">
+<meta property="og:description" content="Tyler Fleming, CS student and UROC Koret Scholar at CSU Monterey Bay, working on web app penetration testing, reverse engineering and software.">
 <meta property="og:url" content="https://1onmyraft.github.io/">
+<meta property="og:image" content="https://1onmyraft.github.io/images/study-buddy.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,16 +22,19 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
-<nav class="nav">
-  <a class="brand" href="index.html" aria-label="Home">tf<span class="caret" aria-hidden="true"></span></a>
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="index.html" aria-label="Tyler Fleming, home">tf<span class="caret" aria-hidden="true"></span></a>
   <div class="nav-links">
     <a href="index.html" aria-current="page">Home</a>
     <a href="about.html">About Me</a>
-    <a href="Tyler_Fleming_Resume.pdf">Resume</a>
-    <button class="theme" id="theme" type="button" aria-label="Toggle light and dark mode">
-      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
-    </button>
+    <a href="cv.html">CV</a>
+    <a href="research.html">Research</a>
+    <a href="news.html">News</a>
+    <a href="resources.html">Resources</a>
   </div>
+  <button class="theme" id="theme" type="button" aria-label="Toggle light and dark mode">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+  </button>
 </nav>
 
 <main id="main">
@@ -39,14 +43,14 @@
   <p class="kicker">~/tyler <span class="dim">$</span> whoami</p>
   <h1>Tyler Fleming</h1>
   <p class="lede">
-    CS student at CSU Monterey Bay. I got into security by taking games apart to see how they work.
+    CS student at CSU Monterey Bay and a UROC Koret Scholar. I got into security by taking games apart to see how they work.
     Now I test web apps for the bugs that actually matter. This summer that meant pen-testing a telehealth
     platform with 2M+ patients and fixing the critical issues I found.
   </p>
   <div class="cta">
-    <a class="btn primary" href="Tyler_Fleming_Resume.pdf">Resume (PDF)</a>
+    <a class="btn primary" href="cv.html">View my CV</a>
     <a class="btn" href="about.html">About me</a>
-    <a class="btn" href="https://github.com/1onmyraft">GitHub</a>
+    <a class="btn" href="research.html">Research</a>
     <a class="btn" href="https://www.linkedin.com/in/tylerjamesfleming">LinkedIn</a>
   </div>
   <ul class="stats" aria-label="Highlights">
@@ -57,8 +61,20 @@
   </ul>
 </header>
 
+<section id="explore" aria-labelledby="explore-h">
+  <h2 id="explore-h"><span class="num">01</span>Explore this portfolio</h2>
+  <div class="tiles">
+    <a class="tile" href="about.html"><span class="tile-k">About Me</span><span>Who I am, how I got into security, and life outside class.</span></a>
+    <a class="tile" href="cv.html"><span class="tile-k">CV</span><span>Education, experience, projects and skills, with a PDF download.</span></a>
+    <a class="tile" href="research.html"><span class="tile-k">Research</span><span>Abstracts, posters and presentations from my Koret research and projects.</span></a>
+    <a class="tile" href="news.html"><span class="tile-k">News &amp; Awards</span><span>Hackathon wins, ICPC results and other recognition.</span></a>
+    <a class="tile" href="resources.html"><span class="tile-k">Resources</span><span>Where to learn more about my field and the programs I'm part of.</span></a>
+    <a class="tile" href="https://www.linkedin.com/in/tylerjamesfleming"><span class="tile-k">LinkedIn ↗</span><span>Connect with me professionally.</span></a>
+  </div>
+</section>
+
 <section id="work">
-  <h2><span class="num">01</span>Work</h2>
+  <h2><span class="num">02</span>Work</h2>
 
   <article class="job">
     <div class="when">Oct 2026 – now</div>
@@ -101,10 +117,12 @@
 </section>
 
 <section id="projects">
-  <h2><span class="num">02</span>Projects</h2>
+  <h2><span class="num">03</span>Projects</h2>
 
   <div class="cards">
     <article class="card feature">
+      <img class="shot" src="images/study-buddy.jpg" width="1600" height="1000" loading="lazy"
+           alt="Study Buddy home page with the headline 'Study smarter, not harder' and a button to connect a Polar H10 heart rate strap.">
       <div class="card-top">
         <span class="badge">1st place · OtterHack 2026</span>
       </div>
@@ -142,7 +160,7 @@
 </section>
 
 <section id="contact" class="contact">
-  <h2><span class="num">03</span>Contact</h2>
+  <h2><span class="num">04</span>Contact</h2>
   <p>Looking for Summer 2027 internships in security or software engineering. The fastest way to reach me is email.</p>
   <a class="email" href="mailto:tylerfleming32@gmail.com">tylerfleming32@gmail.com</a>
   <p class="dim small">Seaside, CA · <a href="https://github.com/1onmyraft">GitHub</a> · <a href="https://www.linkedin.com/in/tylerjamesfleming">LinkedIn</a></p>
@@ -150,7 +168,12 @@
 
 </main>
 
-<footer>© 2026 Tyler Fleming</footer>
+<footer>
+  <div class="foot">
+    <span>© 2026 Tyler Fleming · CSUMB UROC Koret Scholar</span>
+    <span><a href="https://www.linkedin.com/in/tylerjamesfleming">LinkedIn</a> · <a href="https://github.com/1onmyraft">GitHub</a> · <a href="mailto:tylerfleming32@gmail.com">Email</a></span>
+  </div>
+</footer>
 
 <script src="script.js"></script>
 </body>

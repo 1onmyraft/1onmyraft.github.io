@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research & Presentations · Tyler Fleming</title>
+<meta name="description" content="Abstracts, research posters and oral presentations by Tyler Fleming, UROC Koret Scholar at CSU Monterey Bay.">
+<meta property="og:title" content="Research & Presentations · Tyler Fleming">
+<meta property="og:description" content="Abstracts, research posters and oral presentations by Tyler Fleming, UROC Koret Scholar at CSU Monterey Bay.">
+<meta property="og:url" content="https://1onmyraft.github.io/research.html">
+<meta property="og:image" content="https://1onmyraft.github.io/images/study-buddy.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { var t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="index.html" aria-label="Tyler Fleming, home">tf<span class="caret" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="cv.html">CV</a>
+    <a href="research.html" aria-current="page">Research</a>
+    <a href="news.html">News</a>
+    <a href="resources.html">Resources</a>
+  </div>
+  <button class="theme" id="theme" type="button" aria-label="Toggle light and dark mode">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+  </button>
+</nav>
+
+<main id="main">
+
+<header class="hero page-hero">
+  <p class="kicker">~/tyler <span class="dim">$</span> ls research/</p>
+  <h1>Research &amp; presentations</h1>
+  <p class="lede">
+    Abstracts, posters and talks from my work as a UROC Koret Scholar and from projects I've presented.
+  </p>
+</header>
+
+<section aria-labelledby="koret-h">
+  <h2 id="koret-h"><span class="num">01</span>Koret Scholars research</h2>
+  <article class="abstract">
+    <div class="abstract-meta">
+      <span class="badge">In progress</span>
+      <span class="dim small">UROC Koret Scholars · CSU Monterey Bay · 2026–2027</span>
+    </div>
+    <h3>Research abstract coming soon</h3>
+    <p>
+      I'm early in my first year as a Koret Scholar, working with a faculty mentor to define my research
+      question. My abstract, poster and any presentations will be posted here as the project develops.
+    </p>
+  </article>
+</section>
+
+<section aria-labelledby="pres-h">
+  <h2 id="pres-h"><span class="num">02</span>Project presentations</h2>
+  <article class="abstract">
+    <div class="abstract-meta">
+      <span class="badge">1st place · 21 teams</span>
+      <span class="dim small">Project demo · OtterHack 2026, CSU Monterey Bay · April 2026</span>
+    </div>
+    <h3>Study Buddy: using heart rate variability to tell students when to take a break</h3>
+    <p class="authors">Tyler Fleming and two teammates</p>
+
+    <h4>Abstract</h4>
+    <p>
+      Students often push through fatigue instead of taking the breaks that would help them focus.
+      Study Buddy is a web app that uses live physiological data to suggest when to rest. It connects
+      to a Polar H10 chest strap, reads ECG-based heart rate, and estimates stress from heart rate
+      variability (HRV) together with other signals. When the stress estimate rises, the app recommends
+      a break. Our three-person team built the prototype in OtterHack 2026, CSUMB's AI hackathon, using
+      Supabase, Rive and OpenAI Codex. It placed first of 21 teams and is live at
+      <a href="https://study-buddy.dev">study-buddy.dev</a>. Next, we're adding support for Fitbit and
+      other smartwatches so more students can use it without a chest strap.
+    </p>
+
+    <figure class="diagram">
+      <svg viewBox="0 0 760 120" role="img" aria-labelledby="dg-t dg-d">
+        <title id="dg-t">How Study Buddy works</title>
+        <desc id="dg-d">A Polar H10 chest strap streams ECG heart rate data. The app computes heart rate variability, combines it with other signals into a stress estimate, and suggests a break when stress rises.</desc>
+        <g class="dg-box"><rect x="4" y="30" width="160" height="60" rx="10"/><text x="84" y="56">Polar H10</text><text x="84" y="74" class="dg-sub">ECG chest strap</text></g>
+        <g class="dg-box"><rect x="202" y="30" width="160" height="60" rx="10"/><text x="282" y="56">Heart rate</text><text x="282" y="74" class="dg-sub">+ HRV</text></g>
+        <g class="dg-box"><rect x="400" y="30" width="160" height="60" rx="10"/><text x="480" y="56">Stress estimate</text><text x="480" y="74" class="dg-sub">HRV + other signals</text></g>
+        <g class="dg-box dg-end"><rect x="598" y="30" width="158" height="60" rx="10"/><text x="677" y="56">Break suggestion</text><text x="677" y="74" class="dg-sub">when stress rises</text></g>
+        <g class="dg-arrow"><path d="M166 60h30M364 60h30M562 60h30"/><path d="M190 54l7 6-7 6M388 54l7 6-7 6M586 54l7 6-7 6"/></g>
+      </svg>
+      <figcaption>How Study Buddy turns a heartbeat into a study break.</figcaption>
+    </figure>
+
+    <figure>
+      <img class="shot" src="images/study-buddy.jpg" width="1600" height="1000" loading="lazy"
+           alt="Study Buddy home page with the headline 'Study smarter, not harder' and a button to connect a Polar H10 heart rate strap.">
+      <figcaption>The live app at study-buddy.dev.</figcaption>
+    </figure>
+  </article>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Tyler Fleming · CSUMB UROC Koret Scholar</span>
+    <span><a href="https://www.linkedin.com/in/tylerjamesfleming">LinkedIn</a> · <a href="https://github.com/1onmyraft">GitHub</a> · <a href="mailto:tylerfleming32@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
