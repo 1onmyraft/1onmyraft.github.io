@@ -9,3 +9,8 @@ the theme toggle in `script.js`, and images in `images/`.
 
 Plain HTML and CSS, no build step. Edit a page and push to `main`.
 If you change the navigation, update it on every page.
+
+The CV PDF is built from `cv-source/resume.html` with Playwright:
+`node cv-source/render.js Tyler_Fleming_Resume.pdf` (public copy, no phone number).
+Pass a phone number as a second argument for a private copy, and don't commit that one.
+Then refresh the preview image `images/cv-preview.jpg`.

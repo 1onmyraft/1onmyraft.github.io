@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tyler Fleming Resume</title>
+<style>
+  @page { size: Letter; margin: 0; }
+  :root {
+    --red: #C1121F;
+    --ink: #16161a;
+    --muted: #5b5b66;
+    --rule: #e3e3e8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    width: 8.5in; min-height: 11in;
+    padding: 0.45in 0.6in 0.4in;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 9.6pt; line-height: 1.35; color: var(--ink);
+  }
+  a { color: inherit; text-decoration: none; }
+
+  header { position: relative; padding-left: 16px; margin-bottom: 14px; }
+  header::before {
+    content: ""; position: absolute; left: 0; top: 4px; bottom: 3px;
+    width: 5px; background: var(--red);
+  }
+  h1 {
+    font-family: "Space Grotesk", sans-serif; font-weight: 700;
+    font-size: 30pt; line-height: 1; letter-spacing: -0.02em;
+  }
+  .tagline {
+    font-family: "JetBrains Mono", monospace; font-size: 9pt;
+    color: var(--red); margin-top: 6px; letter-spacing: 0.01em;
+  }
+  .contact { margin-top: 6px; font-size: 9pt; color: var(--muted); }
+  .contact span + span::before { content: "·"; margin: 0 7px; color: var(--red); }
+
+  section { margin-top: 11px; }
+  h2 {
+    font-family: "Space Grotesk", sans-serif; font-weight: 700;
+    font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--red); display: flex; align-items: center; gap: 10px;
+    margin-bottom: 6px;
+  }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+
+  .entry { margin-bottom: 8px; }
+  .entry:last-child { margin-bottom: 0; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+  .title { font-weight: 600; font-size: 10pt; }
+  .org { font-weight: 400; }
+  .meta {
+    font-family: "JetBrains Mono", monospace; font-size: 8.2pt;
+    color: var(--muted); white-space: nowrap;
+  }
+  .sub { font-size: 8.8pt; color: var(--muted); margin-top: 1px; }
+  .sub a { color: var(--red); font-family: "JetBrains Mono", monospace; font-size: 8.4pt; }
+  ul { margin-top: 3px; padding-left: 14px; }
+  li { margin-bottom: 1.5px; }
+  li::marker { color: var(--red); }
+  strong { font-weight: 600; }
+
+  .skills { display: grid; grid-template-columns: max-content 1fr; column-gap: 14px; row-gap: 2px; }
+  .skills dt { font-weight: 600; }
+  .honors li { margin-bottom: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Tyler Fleming</h1>
+  <p class="tagline">Computer Science student · Penetration testing · Reverse engineering</p>
+  <p class="contact">
+    <span>Seaside, CA</span><!--PHONE--><span><a href="mailto:tylerfleming32@gmail.com">tylerfleming32@gmail.com</a></span><span><a href="https://www.linkedin.com/in/tylerjamesfleming">linkedin.com/in/tylerjamesfleming</a></span><span><a href="https://github.com/1onmyraft">github.com/1onmyraft</a></span>
+  </p>
+</header>
+
+<section>
+  <h2>Education</h2>
+  <div class="row">
+    <div><span class="title">California State University, Monterey Bay</span> <span class="org">· B.S. Computer Science</span></div>
+    <div class="meta">Expected May 2028</div>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Cybersecurity (Temporary)</span> <span class="org">· Wagr</span></div>
+      <div class="meta">Oct 2026 – Present</div>
+    </div>
+    <ul>
+      <li>Security work for a skill-based betting app that handles real-money transactions.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Software Engineering Intern</span> <span class="org">· NuggMD</span></div>
+      <div class="meta">Jul 2026 – Aug 2026 · Remote</div>
+    </div>
+    <ul>
+      <li>Pen-tested the production web platform of a HIPAA-regulated telehealth company with <strong>2M+ patients</strong>, using Burp Suite and working through the OWASP Top 10.</li>
+      <li>Found and fixed multiple <strong>critical-severity vulnerabilities</strong>, including broken access control flaws (OWASP Top 10).</li>
+      <li>Fixed a set of smaller bugs and broken behavior across the patient-facing site.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">IT &amp; Operations Assistant, Esports Lounge</span> <span class="org">· CSU Monterey Bay</span></div>
+      <div class="meta">Apr 2025 – Present</div>
+    </div>
+    <ul>
+      <li>Keep 20+ gaming PCs running for campus esports events, from hardware upgrades and repairs to performance tuning.</li>
+      <li>Push software deployments, OS updates and user profile changes through a central admin portal.</li>
+      <li>Troubleshoot hardware and software problems for staff and players during daily operations.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Shipping Coordinator &amp; Technical Assistant</span> <span class="org">· NaturesTech Inc.</span></div>
+      <div class="meta">May 2022 – Jun 2024</div>
+    </div>
+    <ul>
+      <li>Ran a $5,000/month Google and Facebook Ads budget for the Shopify store, and shipped 1,000+ packages a month at a 98% on-time rate.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Study Buddy</span> <span class="org">· 1st place, Kelp Your Neighbor Hackathon</span></div>
+      <div class="meta">Apr 2026</div>
+    </div>
+    <div class="sub"><a href="https://study-buddy.dev">study-buddy.dev</a> · Polar H10, Supabase, Rive, OpenAI Codex</div>
+    <ul>
+      <li>Came up with the idea and built it with two teammates: the app reads live ECG data from a Polar H10 chest strap, estimates stress from heart rate variability and other signals, and tells you when to take a break.</li>
+      <li>Placed <strong>1st of 21 teams</strong> at CSUMB's AI hackathon and won the $1,000 prize. The app is live, and Fitbit and smartwatch support is in progress.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Game Client Reverse Engineering</span> <span class="org">· Solo</span></div>
+      <div class="meta">C++ · IDA · Cheat Engine</div>
+    </div>
+    <ul>
+      <li>Reverse-engineered Fortnite's game client with IDA and Cheat Engine, mapping its memory structures in C++ and working out how its software protections operate.</li>
+      <li>Documented the work in videos that reached <strong>10M+ views</strong> on TikTok and YouTube and built a following of 5,000+.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row">
+      <div><span class="title">Crypto Trading Simulator</span> <span class="org">· Team lead</span></div>
+      <div class="meta">Python</div>
+    </div>
+    <div class="sub"><a href="https://github.com/1onmyraft/trading-sim-group-project">github.com/1onmyraft/trading-sim-group-project</a></div>
+    <ul>
+      <li>Led a 4-person team building a Python desktop app that simulates crypto trading on live CoinGecko prices, tracked in GitHub and Trello.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="honors">
+  <h2>Honors</h2>
+  <ul>
+    <li><strong>1st of 21 teams</strong>, Kelp Your Neighbor Hackathon, CSUMB School of Computing and Design (Apr 2026)</li>
+    <li><strong>Moved up to Division 1</strong> at the 2026 ICPC Pacific Northwest Regional after placing <strong>7th in California (Division 2)</strong> in 2025</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Security</dt><dd>Web app penetration testing, OWASP Top 10, broken access control (IDOR), vulnerability remediation, reverse engineering, memory analysis</dd>
+    <dt>Languages</dt><dd>C++, Python, Java, Bash, PowerShell</dd>
+    <dt>Tools</dt><dd>Burp Suite, IDA, Cheat Engine, Linux, Windows, Git, GitHub, Supabase</dd>
+  </dl>
+</section>
+
+</body>
+</html>
