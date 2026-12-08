@@ -74,6 +74,27 @@
       <li><strong>No change</strong><span>in exercise autonomy (BREQ-3) between groups over 6 weeks (p = .821)</span></li>
     </ul>
 
+    <h4>How the study app worked</h4>
+    <div class="split app-split">
+      <div>
+        <p>
+          Both groups logged their sets, reps, weight and muscle soreness in a mobile app called Fitness Insights,
+          backed by a Supabase database. The control group only saw static feedback, like charts of their
+          weekly activity.
+        </p>
+        <p>
+          The experimental group also got AI-written feedback. The app added each person's logged data to
+          preset prompts and sent them to OpenAI's GPT-5.1, which drew on a curriculum of selected peer-reviewed
+          articles. The resulting insight appeared on a screen like this one.
+        </p>
+      </div>
+      <figure class="phone">
+        <img src="images/study-app-ai-feedback.jpg" width="600" height="1157" loading="lazy"
+             alt="The study app's Today's Fitness Agenda screen: a gold robot mascot holding a pickaxe and a message reading 'Hey there! Today is Wednesday, a workout day. Overall, you've trained 8 days and logged 115 total sets.'">
+        <figcaption>The AI feedback screen in the study app.</figcaption>
+      </figure>
+    </div>
+
     <figure>
       <a href="Fleming_Koret_Research_Poster.pdf">
         <img class="shot" src="images/koret-poster.jpg" width="1800" height="1543" loading="lazy"
