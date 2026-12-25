@@ -118,6 +118,15 @@ button.opt.right { border-color: var(--green); background: #143a2a; } button.opt
 .seat .tag { position: absolute; top: -9px; left: 8px; background: var(--cell); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; font-size: 10px; }
 .seat .dealer { position: absolute; top: -9px; right: 8px; background: #f6f6f8; color: #111; border-radius: 50%; width: 18px; height: 18px; font-weight: 700; font-size: 11px; line-height: 18px; }
 .chip { position: absolute; transform: translate(-50%, -50%); background: #000b; border-radius: 10px; padding: 1px 8px; font-size: 12px; font-weight: 600; color: #ffd98a; }
+@media (max-width: 640px) {
+  body { padding: 12px 20px; } .view { padding: 10px 9px; } .card-box { padding: 16px; }
+  .felt { aspect-ratio: 3 / 5; margin-top: 12px; } .felt .oval { inset: 9% 13%; border-radius: 45%; }
+  .seat, .nine .seat { width: 72px; padding: 7px 2px 2px; font-size: 11px; } .seat.hero, .nine .seat.hero { width: 78px; }
+  .seat .last { min-height: 0; } .seat .tag { left: 4px; } .seat .dealer { right: 4px; }
+  .seat .ty { font-size: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .seat .pc.back { width: 14px; height: 18px; border-width: 1px; }
+  .felt .center .pc { width: 28px; height: 40px; font-size: 14px; } .felt .center .pc span { font-size: 13px; } .felt .center .cards { gap: 3px; }
+  .potline { text-align: center; } .chip { font-size: 11px; padding: 0 6px; } .bank { gap: 8px 20px; }
+}
 #pActions { min-height: 44px; } .custom { display: inline-flex; gap: 6px; }
 .brake { display: flex; gap: 16px; align-items: center; width: 100%; background: #2a1618; border: 1px solid var(--red); border-radius: 10px; padding: 16px; } .brake.win { display: block; background: #132a20; border-color: var(--accent); }
 .side .card-box { padding: 16px; } .coach h3 { margin-top: 0; }
