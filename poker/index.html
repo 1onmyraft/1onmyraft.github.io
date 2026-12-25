@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Poker Trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <nav class="views">
+    <button class="view" data-view="home">Home</button>
+    <button class="view" data-view="train">Train</button>
+    <button class="view" data-view="table">Table</button>
+    <button class="view" data-view="trips">Trips</button>
+    <button class="view" data-view="learn">Learn</button>
+    <button class="view" data-view="online">Online</button>
+  </nav>
+
+  <main>
+    <div id="homeView"></div>
+    <div id="trainView" hidden></div>
+    <div id="tableView" hidden></div>
+    <div id="tripsView" hidden></div>
+    <div id="learnView" class="mg learn" hidden></div>
+
+    <div id="onlineView" hidden>
+      <div class="online-bar">
+        <div class="seg"><button data-online="mygame">My hand history</button><button data-online="quiz">HUD stats quiz</button></div>
+        <span id="hhStatus" class="sub"></span>
+        <label class="load">Load CoinPoker file<input type="file" id="hhFile" accept=".txt,text/plain" hidden></label>
+      </div>
+      <div class="mg" id="mygameView"></div>
+      <div class="wrap" id="quizView" hidden>
+        <div class="profile" id="profile"></div>
+        <div class="card-box">
+          <div class="top">
+            <span>Score <b id="score">0 / 0</b></span>
+            <span>Streak <b id="streak">0</b> · Best <b id="best">0</b></span>
+          </div>
+          <div class="focus" id="focus"></div>
+          <div class="concept" id="concept"></div>
+          <p class="story" id="story"></p>
+          <details class="plain" id="plain" open><summary>What's happening? (plain English)</summary><p id="plainText"></p></details>
+          <div class="cards-row">
+            <div><div class="lab">Your hand</div><div class="cards" id="hero"></div></div>
+            <div id="boardWrap"><div class="lab">Board</div><div class="cards" id="board"></div></div>
+          </div>
+          <div class="question" id="question"></div>
+          <div class="opts" id="opts"></div>
+          <div class="feedback" id="feedback"><div class="verdict" id="verdict"></div><div id="why"></div></div>
+          <button class="next" id="next">Next spot ⏎</button>
+          <details class="breakdown"><summary>Score by topic</summary><div id="breakdown"></div></details>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>Offline study tool. Everything stays in this browser. Close it before you play.</footer>
+</div>
+
+<script src="poker.js"></script>
+<script src="stats.js"></script>
+<script src="engine.js"></script>
+<script src="learn.js"></script>
+<script src="online.js"></script>
+<script src="spots.js"></script>
+<script src="play.js"></script>
+<script src="train.js"></script>
+<script src="trips.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
